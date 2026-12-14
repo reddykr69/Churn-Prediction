@@ -1,0 +1,71 @@
+{
+  "best_model": "Gradient Boosting",
+  "best_params": {
+    "classifier__subsample": 0.9,
+    "classifier__n_estimators": 100,
+    "classifier__max_depth": 2,
+    "classifier__learning_rate": 0.1
+  },
+  "best_cv_roc_auc": 0.85,
+  "tuned_test_metrics": {
+    "Accuracy": 0.7424,
+    "Precision": 0.5096,
+    "Recall": 0.7834,
+    "F1": 0.6175,
+    "ROC-AUC": 0.844
+  },
+  "comparison": [
+    {
+      "Model": "Logistic Regression",
+      "CV_Accuracy": 0.7485,
+      "CV_Precision": 0.5169,
+      "CV_Recall": 0.8013,
+      "CV_F1": 0.6283,
+      "CV_ROC_AUC": 0.846,
+      "Test_Accuracy": 0.7381,
+      "Test_Precision": 0.5043,
+      "Test_Recall": 0.7834,
+      "Test_F1": 0.6136,
+      "Test_ROC_AUC": 0.8416
+    },
+    {
+      "Model": "Random Forest",
+      "CV_Accuracy": 0.7749,
+      "CV_Precision": 0.5669,
+      "CV_Recall": 0.6421,
+      "CV_F1": 0.602,
+      "CV_ROC_AUC": 0.8223,
+      "Test_Accuracy": 0.77,
+      "Test_Precision": 0.559,
+      "Test_Recall": 0.6337,
+      "Test_F1": 0.594,
+      "Test_ROC_AUC": 0.8225
+    },
+    {
+      "Model": "Gradient Boosting",
+      "CV_Accuracy": 0.751,
+      "CV_Precision": 0.5205,
+      "CV_Recall": 0.7873,
+      "CV_F1": 0.6266,
+      "CV_ROC_AUC": 0.8478,
+      "Test_Accuracy": 0.7466,
+      "Test_Precision": 0.5147,
+      "Test_Recall": 0.7941,
+      "Test_F1": 0.6246,
+      "Test_ROC_AUC": 0.8434
+    },
+    {
+      "Model": "XGBoost",
+      "CV_Accuracy": 0.7577,
+      "CV_Precision": 0.5295,
+      "CV_Recall": 0.786,
+      "CV_F1": 0.6326,
+      "CV_ROC_AUC": 0.8469,
+      "Test_Accuracy": 0.7551,
+      "Test_Precision": 0.5255,
+      "Test_Recall": 0.7995,
+      "Test_F1": 0.6341,
+      "Test_ROC_AUC": 0.843
+    }
+  ]
+}
